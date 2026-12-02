@@ -193,9 +193,15 @@ This sample demonstrates AI-assisted analysis and does not replace human review.
 
 This project welcomes contributions and suggestions. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution process and the Microsoft CLA requirements.
 
+## Open source compliance
+
+- [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/)
+- Security vulnerability reporting: see [SECURITY.md](SECURITY.md) (MSRC process)
+
 ## License
 
-Code is licensed under the [MIT License](LICENSE). Documentation and other content are licensed under the [Creative Commons Attribution 4.0 International Public License](LICENSE-CODE).
+Code is licensed under the [MIT License](LICENSE). Documentation and non-code content are licensed under
+[CC-BY-4.0](LICENSE-DOCS).
 
 ## Trademarks
 
@@ -205,8 +211,3 @@ Authorized use of Microsoft trademarks or logos is subject to and must follow
 Use of Microsoft trademarks or logos in modified versions of this project must not
 cause confusion or imply Microsoft sponsorship.
 Any use of third-party trademarks or logos are subject to those third-party's policies.
-
-## License
-
-Code is licensed under the [MIT License](LICENSE). Documentation and non-code content are
-licensed under [CC-BY-4.0](LICENSE-CODE).
