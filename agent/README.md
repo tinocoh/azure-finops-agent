@@ -139,5 +139,5 @@ The deploy workflow (`deploy.yml`) injects secrets into App Service as applicati
 ## License
 
 Code is licensed under the [MIT License](../LICENSE). Documentation and non-code content are
-licensed under [CC-BY-4.0](../LICENSE-CODE). See [CONTRIBUTING.md](CONTRIBUTING.md) ·
+licensed under [CC-BY-4.0](../LICENSE-DOCS). See [CONTRIBUTING.md](CONTRIBUTING.md) ·
 [Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
